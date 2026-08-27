@@ -1,9 +1,21 @@
 ---
 author: Michael Matschiner
-level: Intermediate
 title: CladeAge Tutorial
 subtitle: Fossil-based divergence-time estimation with CladeAge
-beastversion: 2.5.0
+beastversion_tutorial: 2.5.0
+workflow: Basic workflow
+status: current
+keywords:
+- birth-death
+- calibration
+- molecular clock
+- relaxed clock
+- divergence time
+packages:
+- CA
+domains:
+- macroevolution
+- palaeontology
 ---
 
 
